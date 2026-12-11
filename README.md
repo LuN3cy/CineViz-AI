@@ -22,7 +22,7 @@
     基于计量电影学与深度学习的视频节奏与视觉分析工具。
     <br />
     <br />
-    <a href="https://github.com/LuN3cy/LuN3cy"><strong>网页精简版 »</strong></a>
+    <a href="https://cineviz.top/"><strong>CineViz 正式网页版 »</strong></a>
   </p>
 </div>
 
